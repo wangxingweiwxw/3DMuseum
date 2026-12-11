@@ -1,0 +1,20 @@
+{
+  "source": "UnityModel/OBJ/666.obj",
+  "sha256": "cb36648bbfa90f65aac91059626befd88960015d6e679f541639a82b47fbc21f",
+  "sourceTriangles": 2905776,
+  "outputTriangles": 13446,
+  "bytes": 968840,
+  "bounds": [
+    [
+      -5.59711,
+      -0.1,
+      -31.8193
+    ],
+    [
+      50.904900000000005,
+      6.2,
+      4.200699999999999
+    ]
+  ],
+  "method": "Retain triangles with area >= 0.08 square metres; diffuse colors, no textures. Exhibition interpretation, not a survey of any partner museum."
+}

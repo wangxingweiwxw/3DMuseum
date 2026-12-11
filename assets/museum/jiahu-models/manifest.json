@@ -1,0 +1,209 @@
+{
+  "checkedAt": "2026-12-10",
+  "source": "User-supplied official model site",
+  "rights": "Retained by original rights holders; no open licence stated on the inspected page",
+  "assets": [
+    {
+      "scene": "scene2",
+      "name": "罐形鼎H70:3",
+      "script": "scene-6006d25e.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/2.glb"
+      ],
+      "sizes": [
+        7895952
+      ],
+      "file": "scene2.glb",
+      "bytes": 7895952,
+      "sha256": "7df6f1045be41439540d9523b023ea51a3e2f489093b8eaf70042fa11e8905be",
+      "extensions": [],
+      "triangles": 85258,
+      "sourcePage": "http://123.52.65.231:8081/#/scene2"
+    },
+    {
+      "scene": "scene10",
+      "name": "盆形鼎M22:2",
+      "script": "scene-289493eb.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/10-kglb.glb"
+      ],
+      "sizes": [
+        6493212
+      ],
+      "file": "scene10.glb",
+      "bytes": 6493212,
+      "sha256": "60fd4ae29141c96bd289c4af8075d61d45158bc460f28b2678dde4f54ab484b5",
+      "extensions": [],
+      "triangles": 75976,
+      "sourcePage": "http://123.52.65.231:8081/#/scene10"
+    },
+    {
+      "scene": "scene91",
+      "name": "网坠T21(3B):10",
+      "script": "scene-5800a604.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/91.glb"
+      ],
+      "sizes": [
+        3890692
+      ],
+      "file": "scene91.glb",
+      "bytes": 3890692,
+      "sha256": "8945acd598836aa4b3265e1886ef764bbc8b9ce5f9a1bb85096980c2beee622f",
+      "extensions": [],
+      "triangles": 41630,
+      "sourcePage": "http://123.52.65.231:8081/#/scene91"
+    },
+    {
+      "scene": "scene105",
+      "name": "石环M411:14",
+      "script": "scene-f074ea48.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/105.glb"
+      ],
+      "sizes": [
+        6654860
+      ],
+      "file": "scene105.glb",
+      "bytes": 6654860,
+      "sha256": "9d2a2f8bf1145767af701ecb8631b3a17c7e371da2258a1d423f769eaf5bb025",
+      "extensions": [],
+      "triangles": 161726,
+      "sourcePage": "http://123.52.65.231:8081/#/scene105"
+    },
+    {
+      "scene": "scene115",
+      "name": "叉形骨器M344:3",
+      "script": "scene-2bbb52ac.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/115.glb"
+      ],
+      "sizes": [
+        6448000
+      ],
+      "file": "scene115.glb",
+      "bytes": 6448000,
+      "sha256": "1034ded99e491ea7b35cf1b137220557ebe5618a795805a09fc610d887f5ec75",
+      "extensions": [],
+      "triangles": 98703,
+      "sourcePage": "http://123.52.65.231:8081/#/scene115"
+    },
+    {
+      "scene": "scene138",
+      "name": "成对骨柄M282:59",
+      "script": "scene-922adbab.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/138.glb"
+      ],
+      "sizes": [
+        3618340
+      ],
+      "file": "scene138.glb",
+      "bytes": 3618340,
+      "sha256": "7583e67ef723a250fb3a51a98d4b26e4bb7603276610fe26fa280ce50e6fa9b5",
+      "extensions": [],
+      "triangles": 49944,
+      "sourcePage": "http://123.52.65.231:8081/#/scene138"
+    },
+    {
+      "scene": "scene195",
+      "name": "石铲M448:1",
+      "script": "scene-19745029.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/195.glb"
+      ],
+      "sizes": [
+        4730372
+      ],
+      "file": "scene195.glb",
+      "bytes": 4730372,
+      "sha256": "ad844bd3f2118b1f455080fed3b01f15f7318f487b9f964f531044eea10f77c9",
+      "extensions": [],
+      "triangles": 59800,
+      "sourcePage": "http://123.52.65.231:8081/#/scene195"
+    },
+    {
+      "scene": "scene202",
+      "name": "石镰T12(3):2",
+      "script": "scene-1b9e3cdf.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/202.glb"
+      ],
+      "sizes": [
+        3070088
+      ],
+      "file": "scene202.glb",
+      "bytes": 3070088,
+      "sha256": "fc22125c906a5e8794f18648175310f47b6ecd473045e2057273fe06037d17a9",
+      "extensions": [],
+      "triangles": 49656,
+      "sourcePage": "http://123.52.65.231:8081/#/scene202"
+    },
+    {
+      "scene": "scene225",
+      "name": "石磨盘H482:4",
+      "script": "scene-248f5bce.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/225.glb"
+      ],
+      "sizes": [
+        4956096
+      ],
+      "file": "scene225.glb",
+      "bytes": 4956096,
+      "sha256": "816f99208c3b30cfd2374e5668793a8ab6c6e2d98d0d41b347b39ea1fefeed33",
+      "extensions": [],
+      "triangles": 99726,
+      "sourcePage": "http://123.52.65.231:8081/#/scene225"
+    },
+    {
+      "scene": "scene242",
+      "name": "绿松石圆形穿孔饰M58:4",
+      "script": "scene-97adeae4.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/242.glb"
+      ],
+      "sizes": [
+        2616976
+      ],
+      "file": "scene242.glb",
+      "bytes": 2616976,
+      "sha256": "af4b4cbe52a8377241b987d0bf4a0ee6677edf52a6a51309f977414e72a1b749",
+      "extensions": [],
+      "triangles": 37490,
+      "sourcePage": "http://123.52.65.231:8081/#/scene242"
+    },
+    {
+      "scene": "scene317",
+      "name": "骨笛M78:2",
+      "script": "scene-51942e11.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/78-2.glb"
+      ],
+      "sizes": [
+        9209560
+      ],
+      "file": "scene317.glb",
+      "bytes": 9209560,
+      "sha256": "b39cf20ec7847dabd705d25fc366beac57eb9027e483a1ffff4f1994fcf8dbfa",
+      "extensions": [],
+      "triangles": 121074,
+      "sourcePage": "http://123.52.65.231:8081/#/scene317"
+    },
+    {
+      "scene": "scene326",
+      "name": "龟甲背甲H502:4",
+      "script": "scene-26574326.js",
+      "models": [
+        "http://123.52.65.231:8081/scene1/328-H502-4背甲.glb"
+      ],
+      "sizes": [],
+      "file": "scene326.glb",
+      "bytes": 10095504,
+      "sha256": "4a4e63f7e46a8f04e577317b59720a356ff3080f159c65a7a0bca2c33801eaed",
+      "extensions": [],
+      "triangles": 139850,
+      "sourcePage": "http://123.52.65.231:8081/#/scene326"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "jiahu",
+  "name": "贾湖遗址博物馆",
+  "rootId": "jiahu-book-01",
+  "pageCount": 11,
+  "exhibitCount": 10,
+  "eyebrow": "PICTUREBOOK / 贾湖的生活线索",
+  "summary": "1 页概览 · 10 页展品与专题",
+  "checkedAt": "2026-12-10",
+  "nodes": [
+    {
+      "id": "jiahu-book-01",
+      "parentId": null,
+      "title": "走进贾湖：声音、食物与日常生活",
+      "image": "./assets/museum/picturebook/jiahu/01.webp",
+      "click": null,
+      "introduction": "贾湖遗址位于河南舞阳，是距今约九千至七千五百年的新石器时代聚落。骨笛、陶器、植物遗存与各类工具，让我们从声音、食物和手艺三个方向认识先民生活。本册从活动提供的展品出发，将器物细节与考古研究连接起来。画面中的河岸与器物组合为艺术化导览，不是遗址全景复原，也不表示所有展品出自同一处遗迹。",
+      "question": "先找出一件与声音有关的器物、一件加工工具和一件佩饰。",
+      "officialSources": [
+        {
+          "title": "山东大学考古学院：张居中谈贾湖遗址的发掘与研究",
+          "url": "https://www.archaeology.sdu.edu.cn/info/1027/2881.htm",
+          "kind": "机构资料"
+        },
+        {
+          "title": "《第四纪研究》：贾湖遗址石制品资源域研究",
+          "url": "https://html.rhhz.net/DSJYJ/20170306.htm",
+          "kind": "研究论文"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [],
+      "referenceImage": null,
+      "referenceImages": []
+    },
+    {
+      "id": "jiahu-book-02",
+      "parentId": "jiahu-book-01",
+      "title": "七孔骨笛：骨管里的声音",
+      "image": "./assets/museum/picturebook/jiahu/02.webp",
+      "click": null,
+      "introduction": "这支骨笛最醒目的线索，是细长骨管上的七个音孔。贾湖骨笛多利用大型鹤类的中空尺骨制成，制作者需要处理管身并安排孔位。孔距、管腔与吹奏方式都会影响声音，七个孔不能简单理解成七个固定音符。现今的测音与试奏帮助我们认识它的音乐能力，却不能证明已经找回某一首贾湖人演奏过的曲子。",
+      "question": "数一数主图上的七个音孔，再比较它们的间距。",
+      "officialSources": [
+        {
+          "title": "河南博物院：舞阳贾湖骨笛",
+          "url": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/mzyp/wyjhgd/list1.html",
+          "kind": "博物馆资料",
+          "note": "用于理解同类器物；不将该网页的馆藏编号、尺寸直接套用到活动素材。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "七孔骨笛"
+      ],
+      "referenceImage": "./assets/museum/jiahu-2-0.webp",
+      "referenceImages": [
+        {
+          "title": "七孔骨笛",
+          "url": "./assets/museum/jiahu-2-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-03",
+      "parentId": "jiahu-book-01",
+      "title": "一墓双笛：放在一起才能看见的差异",
+      "image": "./assets/museum/picturebook/jiahu/03.webp",
+      "click": null,
+      "introduction": "活动素材中的两支骨笛，让我们可以并排比较管身、音孔和保存痕迹。河南博物院资料记录了贾湖一些墓葬同时出土两支骨笛的现象，这种共同出土关系也是重要信息。但仅凭两件器物，不能断定它们总是合奏，更不能直接认定墓主身份。图中的出土小景只解释组合关系，不是某座墓葬的测绘记录；这里也不为素材擅配出土编号。",
+      "question": "除了长短，两支骨笛还可以比较哪些细节？",
+      "officialSources": [
+        {
+          "title": "河南博物院：舞阳贾湖骨笛",
+          "url": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/mzyp/wyjhgd/list1.html",
+          "kind": "博物馆资料",
+          "note": "用于理解同类器物；不将该网页的馆藏编号、尺寸直接套用到活动素材。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "一墓双笛",
+        "一墓双笛2"
+      ],
+      "referenceImage": "./assets/museum/jiahu-0-0.webp",
+      "referenceImages": [
+        {
+          "title": "一墓双笛",
+          "url": "./assets/museum/jiahu-0-0.webp"
+        },
+        {
+          "title": "一墓双笛2",
+          "url": "./assets/museum/jiahu-1-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-04",
+      "parentId": "jiahu-book-01",
+      "title": "成组龟甲：线索与未解的问题",
+      "image": "./assets/museum/picturebook/jiahu/04.webp",
+      "click": null,
+      "introduction": "成组龟甲值得关注的不只是外形，还有它们与其他遗物共同出土的关系。河南博物院所藏的贾湖刻符龟甲，为理解这类遗存提供了比较材料，相关用途存在多种解释。本页依照活动素材表现甲片，不给看不清的部位补画符号。部分龟甲上的刻划是文字起源研究的线索，不能据此认定每件龟甲都有文字，或直接等同于商代甲骨文。",
+      "question": "怎样区分天然纹理、破损和可能的人为加工痕迹？",
+      "officialSources": [
+        {
+          "title": "河南博物院：贾湖遗址刻符龟甲",
+          "url": "https://www.chnmus.net/ch/collection/appraise/details.html?id=512158961319772606",
+          "kind": "博物馆资料",
+          "note": "网页介绍的是河南博物院所藏刻符龟甲，不等于活动图片中的每一件龟甲。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "成组龟甲"
+      ],
+      "referenceImage": "./assets/museum/jiahu-6-0.webp",
+      "referenceImages": [
+        {
+          "title": "成组龟甲",
+          "url": "./assets/museum/jiahu-6-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-05",
+      "parentId": "jiahu-book-01",
+      "title": "稻作标本：一粒稻米里的生活线索",
+      "image": "./assets/museum/picturebook/jiahu/05.webp",
+      "click": null,
+      "introduction": "展品中细小的炭化稻米，把注意力从醒目的大器物带到植物遗存。研究者把植物材料与农业工具、土壤和环境证据一起分析，讨论贾湖的早期稻作。稻米存在并不意味着人们只吃稻米：捕捞、狩猎与采集同样参与了日常生计。观察时先记录颗粒形态和保存状态，不根据插图中放大的大小判断真实尺寸，也不以现代稻穗替代出土标本。",
+      "question": "一粒稻米能回答哪些问题？哪些问题还需要其他证据？",
+      "officialSources": [
+        {
+          "title": "山东大学考古学院：张居中谈贾湖遗址的发掘与研究",
+          "url": "https://www.archaeology.sdu.edu.cn/info/1027/2881.htm",
+          "kind": "机构资料"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "稻作标本"
+      ],
+      "referenceImage": "./assets/museum/jiahu-15-0.webp",
+      "referenceImages": [
+        {
+          "title": "稻作标本",
+          "url": "./assets/museum/jiahu-15-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-06",
+      "parentId": "jiahu-book-01",
+      "title": "石磨盘与石磨棒：石头上的劳动痕迹",
+      "image": "./assets/museum/picturebook/jiahu/06.webp",
+      "click": null,
+      "introduction": "把细长磨棒与磨盘的工作面放在一起，便能想象推磨的基本动作。贾湖石制品研究显示，不同器形与石料选择之间存在联系，磨盘常见砂岩等材料。器形提示用途，磨损与残留物则能继续检验这种判断。不能仅因遗址出土了稻米，就认定眼前每一件磨盘都只加工稻米。图中的手部动作是用法示意，具体加工对象仍需证据支持。",
+      "question": "如果想知道磨盘曾加工什么，你会在表面寻找什么线索？",
+      "officialSources": [
+        {
+          "title": "《第四纪研究》：贾湖遗址石制品资源域研究",
+          "url": "https://html.rhhz.net/DSJYJ/20170306.htm",
+          "kind": "研究论文"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "石磨盘、石磨棒"
+      ],
+      "referenceImage": "./assets/museum/jiahu-11-0.webp",
+      "referenceImages": [
+        {
+          "title": "石磨盘、石磨棒",
+          "url": "./assets/museum/jiahu-11-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-07",
+      "parentId": "jiahu-book-01",
+      "title": "鼎、罐与壶：从器形读懂日常",
+      "image": "./assets/museum/picturebook/jiahu/07.webp",
+      "click": null,
+      "introduction": "先找口沿，再看器腹和底足：活动素材中的三件陶器有不同轮廓，适合练习器形比较。带足的鼎、较高的罐和收口的壶，让人联想到支撑、盛装与取用等不同需求。这些只是认识用途的起点，还要结合器壁残留、使用痕迹和出土背景判断。本页沿用素材的组合名称，不把它说成某一家庭的完整餐具，也不虚构容量或烧造温度。",
+      "question": "哪个器口最便于伸手取物？怎样进一步验证你的判断？",
+      "officialSources": [
+        {
+          "title": "山东大学考古学院：张居中谈贾湖遗址的发掘与研究",
+          "url": "https://www.archaeology.sdu.edu.cn/info/1027/2881.htm",
+          "kind": "机构资料"
+        },
+        {
+          "title": "科学出版社：《舞阳贾湖（二）》书目信息",
+          "url": "https://www.ecsponline.com/goods.php?id=178631",
+          "kind": "考古报告书目",
+          "note": "供查找发掘报告；不是已在线阅读全文的声明。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "鼎罐壶组合"
+      ],
+      "referenceImage": "./assets/museum/jiahu-29-0.webp",
+      "referenceImages": [
+        {
+          "title": "鼎罐壶组合",
+          "url": "./assets/museum/jiahu-29-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-08",
+      "parentId": "jiahu-book-01",
+      "title": "陶片里的酿酒线索：看不见的残留物",
+      "image": "./assets/museum/picturebook/jiahu/08.webp",
+      "click": null,
+      "introduction": "两块不起眼的陶片，能够把我们带进考古实验室。贾湖陶器残留物研究为早期发酵饮料提供了线索，但“曾装过什么”不是看一眼颜色就能确定的，需要取样、分析和比较。研究者对原料及糖化方式还有新的讨论，因此本册不列出唯一的古酒配方。图中显微镜、取样与样品瓶仅示意研究过程，不是这两件素材的具体检测记录。",
+      "question": "为什么一块没有花纹的陶片，也可能保存重要的信息？",
+      "officialSources": [
+        {
+          "title": "山东大学考古学院：张居中谈贾湖遗址的发掘与研究",
+          "url": "https://www.archaeology.sdu.edu.cn/info/1027/2881.htm",
+          "kind": "机构资料"
+        },
+        {
+          "title": "漯河日报：刘莉谈贾湖酿酒研究",
+          "url": "https://www.lhrb.com.cn/2023/11/07/99506383.html",
+          "kind": "研究者访谈",
+          "note": "与早期残留物解释对读，不把某一种配方视为已经完整复原。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "酿酒成分化验陶片"
+      ],
+      "referenceImage": "./assets/museum/jiahu-19-0.webp",
+      "referenceImages": [
+        {
+          "title": "酿酒成分化验陶片",
+          "url": "./assets/museum/jiahu-19-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-09",
+      "parentId": "jiahu-book-01",
+      "title": "渔猎工具：水边与陆地上的食物线索",
+      "image": "./assets/museum/picturebook/jiahu/09-v2.webp",
+      "click": null,
+      "introduction": "陶网坠的穿孔与重量提示了它和绳网的关系：网坠可系在网的下缘，帮助网体在水中展开。本页从活动提供的陶网坠出发，再联系贾湖遗址丰富的渔猎工具，理解先民获取食物的多种办法。右上角是沉网原理示意，不是完整古网的考古复原。判断一件有孔器物的用途，还需要结合形态、磨损位置和出土环境。",
+      "question": "同样都有穿孔，为什么网坠和佩饰的用途可能不同？",
+      "officialSources": [
+        {
+          "title": "山东大学考古学院：张居中谈贾湖遗址的发掘与研究",
+          "url": "https://www.archaeology.sdu.edu.cn/info/1027/2881.htm",
+          "kind": "机构资料"
+        },
+        {
+          "title": "金沙遗址博物馆：能工巧匠出贾湖",
+          "url": "https://www.jinshasitemuseum.com/seardetail/2671",
+          "kind": "博物馆资料",
+          "note": "馆方网站刊载的贾湖考古科普；使用工具形态说明，不照搬其中的最早、唯一等断言。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "陶网坠"
+      ],
+      "referenceImage": "./assets/museum/jiahu-21-0.webp",
+      "referenceImages": [
+        {
+          "title": "陶网坠",
+          "url": "./assets/museum/jiahu-21-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-10",
+      "parentId": "jiahu-book-01",
+      "title": "纺织与缝纫：小工具里的细致手艺",
+      "image": "./assets/museum/picturebook/jiahu/10.webp",
+      "click": null,
+      "introduction": "圆形陶纺轮与细长骨针，把纺线和缝纫两道工序区分开来。纺轮中孔可以插入轴杆，旋转时帮助纤维加捻；骨针的针尖与针眼，则便于穿刺和带线。观察这些小工具，可以认识磨制、钻孔的精细程度。工具能够提示操作方式，却不能单独证明衣服的完整款式与纤维种类。插图中的线与手部动作仅说明用法，不代表出土服饰复原。",
+      "question": "纺轮和骨针各自解决了什么问题？它们的孔有什么不同？",
+      "officialSources": [
+        {
+          "title": "金沙遗址博物馆：能工巧匠出贾湖",
+          "url": "https://www.jinshasitemuseum.com/seardetail/2671",
+          "kind": "博物馆资料",
+          "note": "馆方网站刊载的贾湖考古科普；使用工具形态说明，不照搬其中的最早、唯一等断言。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "陶纺轮",
+        "骨针"
+      ],
+      "referenceImage": "./assets/museum/jiahu-20-0.webp",
+      "referenceImages": [
+        {
+          "title": "陶纺轮",
+          "url": "./assets/museum/jiahu-20-0.webp"
+        },
+        {
+          "title": "骨针",
+          "url": "./assets/museum/jiahu-25-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "jiahu-book-11",
+      "parentId": "jiahu-book-01",
+      "title": "绿松石饰：把颜色变成佩饰",
+      "image": "./assets/museum/picturebook/jiahu/11.webp",
+      "click": null,
+      "introduction": "蓝绿色的小饰物提醒我们，贾湖人的手艺也用于装饰。先观察颜色变化、表面磨制和穿孔，再追问原料来自哪里。中国科学技术大学等机构利用矿物学与地球化学方法研究贾湖绿松石来源，说明产地判断需要多种证据。本册不把研究样品的结论直接套在素材中的每一件饰物上，也不凭颜色鉴定矿物。以细节开始观察，是这次绘本旅程的最后一个练习。",
+      "question": "任选一件展品，写下一个观察、一个猜测和一个新问题。",
+      "officialSources": [
+        {
+          "title": "中国科学技术大学：贾湖绿松石资源来源研究",
+          "url": "https://news.ustc.edu.cn/info/1055/95107.htm",
+          "kind": "研究机构资料"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "绿松石饰"
+      ],
+      "referenceImage": "./assets/museum/jiahu-17-0.webp",
+      "referenceImages": [
+        {
+          "title": "绿松石饰",
+          "url": "./assets/museum/jiahu-17-0.webp"
+        }
+      ]
+    }
+  ]
+}

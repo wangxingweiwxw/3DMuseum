@@ -1,0 +1,212 @@
+{
+  "id": "shanxi",
+  "name": "山西博物馆",
+  "city": "太原",
+  "blurb": "晋侯鸟尊 · 三晋文明",
+  "cover": "./assets/images/covers/shanxi.jpg",
+  "rootId": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+  "nodes": [
+    {
+      "id": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+      "parentId": null,
+      "title": "山西博物院参观指南：开放时间与交通概览",
+      "query": "山西博物馆概览介绍开放时间和交通信息",
+      "image": "./assets/museum/picturebook/2d8b3cae-f782-47f6-aec5-26aa653e4e22.webp",
+      "click": null,
+      "introduction": "从鸟尊出发，沿晋国文化、青铜器与石刻展线阅读山西的历史。目录包含十页展品与专题，既可顺序翻阅，也可直接选择感兴趣的器物。",
+      "originalImage": "./assets/images/exhibits/shanxi/2d8b3cae-f782-47f6-aec5-26aa653e4e22.png",
+      "readings": [
+        {
+          "title": "中国十座“百年博物馆”,你去过哪几个?",
+          "url": "https://zhuanlan.zhihu.com/p/1961889308643428164"
+        }
+      ]
+    },
+    {
+      "id": "4154fe8d-e2b1-41de-9cac-583a4e109c2c",
+      "parentId": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+      "title": "晋侯鸟尊：山西博物院镇馆之宝",
+      "query": "晋侯鸟尊",
+      "image": "./assets/museum/picturebook/4154fe8d-e2b1-41de-9cac-583a4e109c2c.webp",
+      "click": {
+        "x": 0.5853989120336808,
+        "y": 0.8215488215488216
+      },
+      "introduction": "先看鸟形轮廓，再观察器身、尾部与纹饰的连接。以晋侯鸟尊为入口，思考古人如何把动物形象转化为兼具功能与装饰的器物。",
+      "originalImage": "./assets/images/exhibits/shanxi/4154fe8d-e2b1-41de-9cac-583a4e109c2c.png",
+      "readings": [
+        {
+          "title": "我国各大博物馆的镇馆之宝都是什么?各自都有些什么传奇故事?能介绍一件吗?",
+          "url": "https://www.zhihu.com/question/2037463952196641749/answer/2042991393090663513"
+        }
+      ]
+    },
+    {
+      "id": "64431604-eb1c-45f6-bcb4-911148e4493c",
+      "parentId": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+      "title": "三晋文明：晋国春秋",
+      "query": "三晋文明",
+      "image": "./assets/museum/picturebook/64431604-eb1c-45f6-bcb4-911148e4493c.webp",
+      "click": {
+        "x": 0.42470746808864834,
+        "y": 0.20202020202020202
+      },
+      "introduction": "从器物、文字与礼仪线索进入晋国故事。继续阅读组玉佩和侯马盟书，比较随身装饰与书写材料怎样帮助我们理解人与社会的关系。",
+      "originalImage": "./assets/images/exhibits/shanxi/64431604-eb1c-45f6-bcb4-911148e4493c.png",
+      "readings": [
+        {
+          "title": "三晋古迹:跟着山西博物院探访晋都故地",
+          "url": "https://zhuanlan.zhihu.com/p/28665842"
+        }
+      ]
+    },
+    {
+      "id": "edacf2c0-eb4e-4ffc-b9d5-ec59e683e841",
+      "parentId": "64431604-eb1c-45f6-bcb4-911148e4493c",
+      "title": "晋地珍宝：青铜与遗存",
+      "query": "晋地珍",
+      "image": "./assets/museum/picturebook/edacf2c0-eb4e-4ffc-b9d5-ec59e683e841.webp",
+      "click": {
+        "x": 0.8400796911163737,
+        "y": 0.8251402918069585
+      },
+      "introduction": "本专题连接不同材料与用途的展品。青铜器可以从结构和纹饰阅读，石刻则可从人物、服饰与场景细节中寻找文化交流的线索。",
+      "originalImage": "./assets/images/exhibits/shanxi/edacf2c0-eb4e-4ffc-b9d5-ec59e683e841.png",
+      "readings": [
+        {
+          "title": "山西博物院有哪些特别的藏品?",
+          "url": "https://www.zhihu.com/question/306530197/answer/3497433402"
+        }
+      ]
+    },
+    {
+      "id": "2d6219f5-376d-42c3-8863-960622bf8672",
+      "parentId": "edacf2c0-eb4e-4ffc-b9d5-ec59e683e841",
+      "title": "赵卿墓车马坑",
+      "query": "赵卿墓车马坑",
+      "image": "./assets/museum/picturebook/2d6219f5-376d-42c3-8863-960622bf8672.webp",
+      "click": {
+        "x": 0.7238563197095892,
+        "y": 0.19483726150392816
+      },
+      "introduction": "通过车马遗存的排列与结构，尝试理解考古现场如何保留过去的空间关系。观察时既关注单件构件，也留意它们在整体布局中的位置。",
+      "originalImage": "./assets/images/exhibits/shanxi/2d6219f5-376d-42c3-8863-960622bf8672.png",
+      "readings": [
+        {
+          "title": "山西青铜博物展出了哪些青铜器物?",
+          "url": "https://www.zhihu.com/question/539493711/answer/1976611149928740314"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-owl-you",
+      "parentId": "edacf2c0-eb4e-4ffc-b9d5-ec59e683e841",
+      "title": "鸮卣：猫头鹰为什么成为酒器",
+      "query": "鸮卣：猫头鹰为什么成为酒器",
+      "image": "./assets/museum/picturebook/planned-shanxi-owl-you.webp",
+      "click": null,
+      "introduction": "圆眼、双翼与器盖让一件盛酒器呈现出鲜明的鸟形。把动物形象和容器结构分开观察，认识古人如何将自然中的生命转化为礼器，也理解“看起来可爱”之外的用途与工艺。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-owl-you.png",
+      "readings": [
+        {
+          "title": "太原一日游精华攻略:从山西博物院到晋祠",
+          "url": "https://zhuanlan.zhihu.com/p/1952772282909987752"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-dragon-gong",
+      "parentId": "edacf2c0-eb4e-4ffc-b9d5-ec59e683e841",
+      "title": "龙形觥：一件盛酒器里的动物世界",
+      "query": "龙形觥：一件盛酒器里的动物世界",
+      "image": "./assets/museum/picturebook/planned-shanxi-dragon-gong.webp",
+      "click": null,
+      "introduction": "龙形觥将器形和多种动物纹饰融为一体。沿着龙首、器盖和器身逐处观察，认识商代青铜装饰的丰富想象，并比较山西地区器物与其他地区礼器在造型上的差异。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-dragon-gong.png",
+      "readings": [
+        {
+          "title": "山西博物院有哪些镇馆之宝?",
+          "url": "https://www.zhihu.com/question/566912851/answer/26411272531"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-jade-pendants",
+      "parentId": "64431604-eb1c-45f6-bcb4-911148e4493c",
+      "title": "晋侯夫人组玉佩：佩在身上的礼仪",
+      "query": "晋侯夫人组玉佩：佩在身上的礼仪",
+      "image": "./assets/museum/picturebook/planned-shanxi-jade-pendants.webp",
+      "click": null,
+      "introduction": "一组玉佩由多个形态不同的部件串联而成，行走时也会产生声音。从组件排列、佩挂位置与纹饰入手，认识玉器如何兼具装饰和礼仪意义，感受西周贵族服饰中的秩序感。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-jade-pendants.png",
+      "readings": [
+        {
+          "title": "晋侯夫人玉组佩、多节活环套练玉佩——中国古代玉器管窥(七)",
+          "url": "https://zhuanlan.zhihu.com/p/1963785685757589131"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-houma-oaths",
+      "parentId": "64431604-eb1c-45f6-bcb4-911148e4493c",
+      "title": "侯马盟书：把承诺写在玉石上",
+      "query": "侯马盟书：把承诺写在玉石上",
+      "image": "./assets/museum/picturebook/planned-shanxi-houma-oaths.webp",
+      "click": null,
+      "introduction": "细小的盟书保存了春秋时期盟誓活动的文字线索。放大字迹并配合情境说明，理解参与者为何立誓、盟约怎样约束关系，也看看出土文字如何帮助我们认识晋国社会。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-houma-oaths.png",
+      "readings": [
+        {
+          "title": "来山西先去看看山西省博物院吧(一)",
+          "url": "https://zhuanlan.zhihu.com/p/2039595836737369457"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-goose-fish-lamp",
+      "parentId": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+      "title": "雁鱼铜灯：照明器具里的巧妙结构",
+      "query": "雁鱼铜灯：照明器具里的巧妙结构",
+      "image": "./assets/museum/picturebook/planned-shanxi-goose-fish-lamp.webp",
+      "click": null,
+      "introduction": "大雁衔鱼的造型隐藏着灯盘、导烟通道和器身之间的联系。用剖面示意跟随烟气的路径，认识汉代工匠如何把照明、造型与使用体验结合起来，也观察器物拆装的巧思。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-goose-fish-lamp.png",
+      "readings": [
+        {
+          "title": "国内处于某领域天花板级别的旅游景点有哪些?",
+          "url": "https://www.zhihu.com/question/630423831/answer/1930540874938423204"
+        }
+      ]
+    },
+    {
+      "id": "planned-shanxi-yuhong-sarcophagus",
+      "parentId": "2d8b3cae-f782-47f6-aec5-26aa653e4e22",
+      "title": "虞弘墓石椁：石头上的交流故事",
+      "query": "虞弘墓石椁：石头上的交流故事",
+      "image": "./assets/museum/picturebook/planned-shanxi-yuhong-sarcophagus.webp",
+      "click": null,
+      "introduction": "石椁上的人物、服饰与宴饮图像带来不同地域文化交汇的线索。以画面细节为入口，认识虞弘所处时代的人员往来和文化交流，学习怎样从图像提出问题，而非只看装饰是否华丽。",
+      "imageKind": "illustration",
+      "officialSources": [],
+      "originalImage": "./assets/images/exhibits/shanxi/planned-shanxi-yuhong-sarcophagus.png",
+      "readings": [
+        {
+          "title": "山西博物院超高效逛展指南!路线+必看+讲解!",
+          "url": "https://zhuanlan.zhihu.com/p/2032390341089834444"
+        }
+      ]
+    }
+  ],
+  "pageCount": 11,
+  "exhibitCount": 10
+}

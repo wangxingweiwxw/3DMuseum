@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-10",
+  "authoring": "tools/shanxi-artifact-geometry.mjs",
+  "units": "game metres, display scale only",
+  "textures": "No photographic textures; geometry and deterministic vertex colours",
+  "assets": [
+    {
+      "name": "晋侯鸟尊",
+      "file": "jin-bird-zun.glb",
+      "reference": "assets/museum/shanxi-3-4.webp",
+      "referenceSha256": "2ce7657d276a2a94897b3e1754341a3bccadb3c927d1816123a6526da2918317",
+      "features": [
+        "回首凤鸟与立冠",
+        "小鸟盖钮与分体器盖",
+        "双足、卷尾与翼部纹带"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 603308,
+      "sha256": "0b1081612d47796016c7316b69119d9d6ebdfa21441a5ecb57b78762a9f04a2c",
+      "triangles": 18036,
+      "meshes": 3,
+      "bounds": {
+        "min": [
+          -0.806562219298955,
+          0,
+          -0.538592390914589
+        ],
+        "max": [
+          0.8065622192989551,
+          2.45,
+          0.538592390914589
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "侯马盟书",
+      "file": "houma-oath-tablets.glb",
+      "reference": "assets/museum/shanxi-0-0.webp",
+      "referenceSha256": "b1d4ff78aecbbbce6c75233b819e681ffb9480834e035012c5af26810b3f248d",
+      "features": [
+        "细长尖首薄片",
+        "不规则断口与厚度",
+        "示意书迹，非文字摹本"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 742124,
+      "sha256": "ef6ff9a10b6080bcaf156fdb0cdd62c896226e881974610917331b2d25980a49",
+      "triangles": 13248,
+      "meshes": 3,
+      "bounds": {
+        "min": [
+          -1.425,
+          0,
+          -0.9945888279891535
+        ],
+        "max": [
+          1.425,
+          0.04987256572054216,
+          0.9945888279891536
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "刖人守囿车",
+      "file": "gatekeeper-wagon.glb",
+      "reference": "assets/museum/shanxi-1-2.webp",
+      "referenceSha256": "15847ab39077024bd8e771f2d650925b9224043dfe7bf80d4347384a60933286",
+      "features": [
+        "辐条车轮与轮轴",
+        "车厢格栅与侧门",
+        "车顶鸟饰与守门人物"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 1047524,
+      "sha256": "3e6d6c0133fc460be3a962bc82a8c79cb33f89abca216d6322fee3017741751d",
+      "triangles": 29392,
+      "meshes": 7,
+      "bounds": {
+        "min": [
+          -1.361785825461558,
+          0,
+          -1.025
+        ],
+        "max": [
+          1.361785825461558,
+          2.0182738351531317,
+          1.025
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/6/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "吃饼骑驼俑",
+      "file": "camel-and-rider.glb",
+      "reference": "assets/museum/shanxi-2-0.webp",
+      "referenceSha256": "d42d642a0080eb66d7461271e576f97e320675e7d93df1176d0a904de48bbf9c",
+      "features": [
+        "长颈与昂首张口",
+        "双峰、鞍垫与行囊",
+        "抬手吃饼的骑者"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 934460,
+      "sha256": "53bc2e0a6babbc97a7c58d71c8d77422fbe0f6fa6a25108a24adf3637dca7eca",
+      "triangles": 28808,
+      "meshes": 5,
+      "bounds": {
+        "min": [
+          -1.025,
+          0,
+          -1.025
+        ],
+        "max": [
+          1.025,
+          2.26578757076261,
+          1.025
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "晋公盘",
+      "file": "jin-gong-pan.glb",
+      "reference": "assets/museum/shanxi-4-0.webp",
+      "referenceSha256": "964a7cae77de35d6ecad471450d9f9ab65456eca0583b4ca6e12804046835a44",
+      "features": [
+        "浅盘、双耳与托足",
+        "盘内鸟、鱼、龟群",
+        "同心纹带与盘沿装饰"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 1919520,
+      "sha256": "228ac87457fc48412e551b8e285c5237e42102b1f5869e4a2410341bf9c251d6",
+      "triangles": 59060,
+      "meshes": 2,
+      "bounds": {
+        "min": [
+          -1.0892424022526392,
+          0,
+          -1.025
+        ],
+        "max": [
+          1.0892424022526392,
+          0.8604712258102115,
+          1.025
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "木板漆画",
+      "file": "painted-lacquer-screen.glb",
+      "reference": "assets/museum/shanxi-5-1.webp",
+      "referenceSha256": "05e6af2f6184e2d3a1833a359510b4d7dff467e45f4cc283801ba38505cb00be",
+      "features": [
+        "两片有厚度的木板",
+        "朱红漆面与多层画面",
+        "人物轮廓及题记位置示意"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 935280,
+      "sha256": "e9754e8043fe700f134bdb108ffcccb70e332632ba6a2c2c0288000b4d50190f",
+      "triangles": 25968,
+      "meshes": 5,
+      "bounds": {
+        "min": [
+          -0.9162383562055256,
+          0,
+          -0.3214871481312156
+        ],
+        "max": [
+          0.9162383562055256,
+          2.45,
+          0.3214871481312156
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "董明墓戏俑",
+      "file": "dongming-opera-stage.glb",
+      "reference": "assets/museum/shanxi-6-4.webp",
+      "referenceSha256": "392ef68f7eb0b0d71964c6075911398d701c6bd121c288b37f4a361b05e1b29c",
+      "features": [
+        "五位不同帽饰与衣色的戏俑",
+        "柱、檐与戏台台基",
+        "仿木构屋顶和瓦垄"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 1635456,
+      "sha256": "904d67d3fd4c25cb31382ec96a7831426fabf1c417be4d71ee1eb1b0f4503e96",
+      "triangles": 48600,
+      "meshes": 10,
+      "bounds": {
+        "min": [
+          -1.425,
+          0,
+          -0.6188672340334623
+        ],
+        "max": [
+          1.425,
+          2.305708581784227,
+          0.6188672340334624
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/4/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/5/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/6/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/7/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/8/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/9/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "虞弘墓石椁",
+      "file": "yuhong-stone-chamber.glb",
+      "reference": "assets/museum/shanxi-7-1.webp",
+      "referenceSha256": "7557948d6f2fd23a389f18d6203a68e7fcecd306c43547febb68e4040497d78c",
+      "features": [
+        "三开间门面与四根前柱",
+        "莲瓣柱础和屋宇式顶盖",
+        "分格浮雕与厚实底座"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 2288968,
+      "sha256": "fc77470322f2f295bbef5b70763eb90e40cc12c1523b670c4ddfec3ed602fdc2",
+      "triangles": 69052,
+      "meshes": 4,
+      "bounds": {
+        "min": [
+          -1.3712268623094999,
+          0,
+          -1.025
+        ],
+        "max": [
+          1.3712268623094999,
+          2.2251799875508804,
+          1.025
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/3/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "鸮卣",
+      "file": "owl-you-vessel.glb",
+      "reference": "assets/museum/shanxi-8-2.webp",
+      "referenceSha256": "080000577192eeefd6d3acc45f4dca28da21d524139f07c45bcdc4918ac73726",
+      "features": [
+        "圆顶器盖与短钮",
+        "双眼、弯喙和翼纹",
+        "鼓腹与短足"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 404340,
+      "sha256": "3278b46050e216db113d576b3348e87a8634691b0181a11cbeac712f6124f30c",
+      "triangles": 12388,
+      "meshes": 3,
+      "bounds": {
+        "min": [
+          -0.7964594899683612,
+          0,
+          -0.6782982702613894
+        ],
+        "max": [
+          0.7964594899683612,
+          2.45,
+          0.6782982702613894
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    },
+    {
+      "name": "龙形觥",
+      "file": "dragon-gong-vessel.glb",
+      "reference": "assets/museum/shanxi-9-2.webp",
+      "referenceSha256": "43a8d1506c8f8da1aabf3e47305e872b065e448839746d37ed11ed5e28d6b54e",
+      "features": [
+        "修长上翘的器腹",
+        "双角、兽首与张口",
+        "分体长盖与短足"
+      ],
+      "method": "Parametric mesh authored from visual references; reverse surfaces and ornament simplified",
+      "rights": "Original generated mesh; reference photo remains subject to the supplied activity terms",
+      "bytes": 387868,
+      "sha256": "c51760281753ddd0418e75f3a3e973d7d4125920f3273bec34b9074906d77b10",
+      "triangles": 10844,
+      "meshes": 3,
+      "bounds": {
+        "min": [
+          -1.425,
+          0,
+          -0.39932427847129176
+        ],
+        "max": [
+          1.425,
+          1.2010452094366866,
+          0.39932427847129176
+        ]
+      },
+      "validation": {
+        "errors": 0,
+        "warnings": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/0/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/1/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/2/primitives/0/attributes/TEXCOORD_0"
+          }
+        ]
+      }
+    }
+  ]
+}

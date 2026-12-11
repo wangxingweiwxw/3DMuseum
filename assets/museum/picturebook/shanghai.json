@@ -1,0 +1,343 @@
+{
+  "id": "shanghai-natural",
+  "name": "上海自然博物馆",
+  "rootId": "shanghai-book-01",
+  "pageCount": 11,
+  "exhibitCount": 10,
+  "checkedAt": "2026-12-10",
+  "nodes": [
+    {
+      "id": "shanghai-book-01",
+      "parentId": null,
+      "title": "概览：从生命长河走进自然万象",
+      "image": "./assets/museum/picturebook/shanghai/01.webp",
+      "click": null,
+      "introduction": "上海自然博物馆坐落于静安雕塑公园内，建筑设计借鉴螺壳的盘旋结构。馆内以演化串起自然、人类与环境的关系，而不只是把大型动物排在一起。本册从活动提供的九种动物素材出发，先比较形态，再读懂证据，最后回到人与自然的共同未来。图中建筑为艺术化示意，不是建筑测绘图。",
+      "question": "试着在目录中找出：哪些是已经灭绝的动物，哪些仍生活在今天？",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：展馆概况",
+          "url": "https://www.snhm.org.cn/cszl/zggk.htm",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "上海自然博物馆：博物馆简介",
+          "url": "https://www.snhm.org.cn/gywm/bwgjj.htm",
+          "kind": "馆方资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "参观上海自然博物馆新馆是怎样的体验?",
+          "url": "https://www.zhihu.com/question/29387162/answer/129043796558",
+          "author": "地球知识局",
+          "kind": "知乎延伸阅读",
+          "note": "社区讨论与个人经验，不代表馆方结论。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": null
+    },
+    {
+      "id": "shanghai-book-02",
+      "parentId": "shanghai-book-01",
+      "title": "阿根廷龙：长颈巨兽的身体密码",
+      "image": "./assets/museum/picturebook/shanghai/02.webp",
+      "click": null,
+      "introduction": "先沿着阿根廷龙的轮廓，从小头、长颈看到粗壮四肢与长尾。官网资源索引收录了阿根廷龙图片，活动素材则提供了复原形象，适合用来练习整体观察。复原图的皮肤颜色、姿态与环境不等于直接保存下来的化石证据；不同研究的体型估计也不能当作每一件展品的实测尺寸。这里不把“最大恐龙”排行榜写成确定结论。",
+      "question": "哪一处结构让你想到“支撑重量”？把看到的形态与猜测的作用分开记录。",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：资料查询（阿根廷龙图片索引）",
+          "url": "https://www.snhm.org.cn/jyhd/zlcx.htm",
+          "kind": "馆方资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "世界上最大的恐龙是什么?",
+          "url": "https://www.zhihu.com/question/13841086579/answer/1891834865328047371",
+          "author": "高松氏灯龙",
+          "kind": "知乎延伸阅读",
+          "note": "讨论巨型恐龙的体型估计；文中的具体排名与数值不作为本册定论。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-8-0.webp"
+    },
+    {
+      "id": "shanghai-book-03",
+      "parentId": "shanghai-book-01",
+      "title": "暴龙：从牙齿到步态的线索",
+      "image": "./assets/museum/picturebook/shanghai/03.webp",
+      "click": null,
+      "introduction": "暴龙是以两条后肢行走的大型兽脚类恐龙，生活在白垩纪晚期。它的大头和带锯齿的牙齿与肉食有关，前肢却相对短小。把阿根廷龙的四肢与它比较，会发现不同身体结构带来不同的运动方式。短前肢的具体用途仍有多种解释，不能仅凭一幅图断言它是“没用的手”。绘本姿态与颜色属于示意复原。",
+      "question": "先找出两条支撑身体的后肢，再说说你还需要什么证据才能判断前肢的用途。",
+      "officialSources": [
+        {
+          "title": "英国自然历史博物馆：Tyrannosaurus",
+          "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "霸王龙前面两只小手手是干嘛用的?",
+          "url": "https://www.zhihu.com/question/280876600/answer/3579871563",
+          "author": "天边有个阿拉什",
+          "kind": "知乎延伸阅读",
+          "note": "对前肢用途的社区讨论；争议与假说请结合馆方科普阅读。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-5-0.webp"
+    },
+    {
+      "id": "shanghai-book-04",
+      "parentId": "shanghai-book-01",
+      "title": "多棘沱江龙：背板与尾刺的秘密",
+      "image": "./assets/museum/picturebook/shanghai/04.webp",
+      "click": null,
+      "introduction": "多棘沱江龙属于剑龙类，化石发现于四川，生活在侏罗纪晚期。低小的头、背部的骨板和尾端尖刺，是最适合比较的形态线索。上海自然博物馆馆校合作材料也用它与永川龙组织观察讨论，并明确提醒背板的功能存在不同解释。我们可以提出散热、展示或防御等问题，却不应把某一种假说画成已经证明的唯一答案。",
+      "question": "背板和尾刺的位置、形状有何不同？哪些是你能直接看到的，哪些只是功能推测？",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：馆校合作中的多棘沱江龙观察",
+          "url": "https://nao.snhm.org.cn/nao/web/search?key=%E8%BF%9B%E5%8C%96",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "重庆自然博物馆：多棘沱江龙",
+          "url": "https://www.cmnh.org.cn/web/article/web/content_1449044009249091584.html",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "人与自然——北京自然博物馆参访",
+          "url": "https://zhuanlan.zhihu.com/p/336232692",
+          "author": "Mcallor",
+          "kind": "知乎延伸阅读",
+          "note": "另一座自然博物馆的参观观察，用于比较观展方法，不是上海馆展位说明。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-2-0.webp"
+    },
+    {
+      "id": "shanghai-book-05",
+      "parentId": "shanghai-book-01",
+      "title": "刃齿虎：长犬齿不是全部答案",
+      "image": "./assets/museum/picturebook/shanghai/05-v2.webp",
+      "click": null,
+      "introduction": "刃齿虎最醒目的特征是延长的上犬齿，但认识一种古兽不能只看牙齿。还要比较头骨、前肢、身体比例和尾部。馆方曾以增强现实展示刃齿虎，提示我们：展览中的“复活”是解释科学的方式，不是目击记录。骨骼可以帮助研究形态，毛色、具体动作与社会行为则需要另外的证据；本页不把它画成现生东北虎的条纹版本。",
+      "question": "把“牙齿很长”和“它一定怎样捕猎”分成观察与推测两栏。",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：增强现实中的刃齿虎",
+          "url": "https://www.snhm.org.cn/cgfw/appDown.htm",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "皇家安大略博物馆：刃齿虎化石研究",
+          "url": "https://www.rom.on.ca/magazine/new-discovery-sheds-light-mysterious-family-life-notorious-sabre-toothed-tiger",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "第十二章 潘帕斯巨兽",
+          "url": "https://zhuanlan.zhihu.com/p/611336241",
+          "author": "唐韵豪情",
+          "kind": "知乎延伸阅读",
+          "note": "南美史前动物主题文章，含情境复原；不作为捕猎行为的直接证据。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-1-0.webp"
+    },
+    {
+      "id": "shanghai-book-06",
+      "parentId": "shanghai-book-01",
+      "title": "披毛犀：冰期草原的厚外衣",
+      "image": "./assets/museum/picturebook/shanghai/06.webp",
+      "click": null,
+      "introduction": "披毛犀让人看到犀牛家族曾经适应寒冷环境的一面。浓密被毛、低垂的头部和高齿冠等线索，把它与干冷草原联系起来。中科院研究人员通过化石和稳定同位素等资料研究它的食性与环境，说明“吃什么、住哪里”不能只凭外表猜测。它的消失涉及环境与种群变化等复杂问题，本册不把灭绝归结为一场风雪或一个单独原因。",
+      "question": "除被毛外，科学家还能从哪些材料中寻找它适应环境的证据？",
+      "officialSources": [
+        {
+          "title": "中科院古脊椎所：披毛犀古生态研究",
+          "url": "https://ivpp.cas.cn/xwdt/kyjz/202404/t20240418_7123100.html",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "气候变化和人类狩猎让披毛犀走向灭绝",
+          "url": "https://zhuanlan.zhihu.com/p/702872989",
+          "author": "中国科学报",
+          "kind": "知乎延伸阅读",
+          "note": "中国科学报的研究报道；用于理解研究方法与多因素解释。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-4-0.webp"
+    },
+    {
+      "id": "shanghai-book-07",
+      "parentId": "shanghai-book-01",
+      "title": "美洲大地懒：陆地上的巨大身影",
+      "image": "./assets/museum/picturebook/shanghai/07-v2.webp",
+      "click": null,
+      "introduction": "美洲大地懒是已经灭绝的巨型地栖树懒。不要把今天树梢上的小型树懒直接放大：观察它粗壮的后肢、尾部与长爪，再理解常见的抬起前身取食复原。这样的姿态表达了对骨骼和生活方式的解释，并不说明每一时刻都直立行走。皮毛的厚度与颜色同样含有复原成分，本页的长毛外观不能代替该物种皮肤保存证据。",
+      "question": "图中哪些部位参与支撑？如果只有一块骨头，你能复原整个身体吗？",
+      "officialSources": [
+        {
+          "title": "英国自然历史博物馆：What was Megatherium?",
+          "url": "https://www.nhm.ac.uk/discover/what-was-megatherium.html",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "南美哺乳动物——在美国芝加哥菲尔德自然史博物馆(Field Museum)中看到的生物进化史(53)",
+          "url": "https://zhuanlan.zhihu.com/p/2044864042615968666",
+          "author": "wstcbh",
+          "kind": "知乎延伸阅读",
+          "note": "菲尔德博物馆参观文章，作为同类动物的跨馆比较，不是上海馆展品档案。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-7-0.webp"
+    },
+    {
+      "id": "shanghai-book-08",
+      "parentId": "shanghai-book-01",
+      "title": "东北虎：林间的条纹行者",
+      "image": "./assets/museum/picturebook/shanghai/08.webp",
+      "click": null,
+      "introduction": "从橙黄色被毛上的深色条纹开始，再看足掌、肩部和尾巴。上海自然博物馆藏品页记录了东北虎与北方森林环境的联系。对一件动物标本的阅读，既包括外形，也包括它离不开的栖息地。条纹可以直接观察，种群数量与保护成效则需要长期监测。本册不采用“动物战斗力排名”，也不把插图中的场景当作真实拍摄记录。",
+      "question": "如果森林被道路与建设分割，只保护动物本身够不够？",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：东北虎",
+          "url": "https://www.snhm.org.cn/cpjc/info.htm?eid=943",
+          "kind": "馆方资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "你知道哪些特别的珍稀动物?",
+          "url": "https://www.zhihu.com/question/652724396/answer/3467660870",
+          "author": "橙心大柚子",
+          "kind": "知乎延伸阅读",
+          "note": "珍稀动物主题回答；保护级别与分类等信息以官方资料为准。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-0-0.webp"
+    },
+    {
+      "id": "shanghai-book-09",
+      "parentId": "shanghai-book-01",
+      "title": "小熊猫：树梢上的红色邻居",
+      "image": "./assets/museum/picturebook/shanghai/09-v2.webp",
+      "click": null,
+      "introduction": "小熊猫有红褐色被毛、醒目的脸部斑纹与蓬松环纹尾，常在树上活动。弯曲的足爪帮助攀爬，尾巴有助于保持平衡。史密森学会的物种资料把它列入小熊猫科，并说明竹类是其重要食物。“小熊猫”不是“大熊猫小时候”的名字；分类不能仅凭体型大小或中文名字判断。对它的保护，也离不开适合生存的森林与竹林。",
+      "question": "找出尾巴上的环纹，再比较足爪与东北虎的足掌。",
+      "officialSources": [
+        {
+          "title": "史密森学会：Red panda",
+          "url": "https://nationalzoo.si.edu/animals/red-panda",
+          "kind": "补充权威资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "你知道哪些特别的珍稀动物?",
+          "url": "https://www.zhihu.com/question/652724396/answer/3467660870",
+          "author": "橙心大柚子",
+          "kind": "知乎延伸阅读",
+          "note": "社区讨论与个人经验，不代表馆方结论。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-3-0.webp"
+    },
+    {
+      "id": "shanghai-book-10",
+      "parentId": "shanghai-book-01",
+      "title": "獐：长犬齿的温和食客",
+      "image": "./assets/museum/picturebook/shanghai/10.webp",
+      "click": null,
+      "introduction": "獐是一种小型鹿科动物，没有鹿角，雄獐发达的上犬齿尤其引人注意。馆方藏品页将它列为植食性动物，并介绍了河岸、草坡等生境。长犬齿并不自动意味着肉食，这正是比较獐与刃齿虎的有趣之处。上海自然博物馆参与的自然教育也关注獐等本土动物的恢复，让一件标本连接到城市周边仍在发生的生态故事。",
+      "question": "同样有长犬齿，为什么不能据此认定獐和刃齿虎吃同样的食物？",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：獐",
+          "url": "https://www.snhm.org.cn/cpjc/info.htm?eid=631",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "上海科技馆：城市自然守护者",
+          "url": "https://group.sstm.org.cn/article/5276847/32",
+          "kind": "馆方资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "参观上海自然博物馆新馆是怎样的体验?",
+          "url": "https://www.zhihu.com/question/29387162/answer/129043796558",
+          "author": "地球知识局",
+          "kind": "知乎延伸阅读",
+          "note": "社区讨论与个人经验，不代表馆方结论。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": "./assets/museum/shanghai-6-0.webp"
+    },
+    {
+      "id": "shanghai-book-11",
+      "parentId": "shanghai-book-01",
+      "title": "把观察变成发现：标本、化石与复原图",
+      "image": "./assets/museum/picturebook/shanghai/11-v2.webp",
+      "click": null,
+      "introduction": "自然博物馆把不同证据放在一起：保存下来的标本与化石，让人观察形态；模型和科学绘画，则帮助解释那些难以直接看见的部分。阅读时可以写下三句话：“我看见了什么”“我据此猜测什么”“还需要什么证据”。这种提问方式比记住一个最大的数字更有用。本册的全部插图都是 AI 辅助绘本示意，不能作为馆藏鉴定图或精确科学复原。",
+      "question": "选一页绘本，把事实、推测和仍想追问的问题各写一条。",
+      "officialSources": [
+        {
+          "title": "上海自然博物馆：博物馆简介",
+          "url": "https://www.snhm.org.cn/gywm/bwgjj.htm",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "上海自然博物馆：藏品分类（展览背景）",
+          "url": "https://www.snhm.org.cn/cpjc/index.htm",
+          "kind": "馆方资料"
+        }
+      ],
+      "readings": [
+        {
+          "title": "参观上海自然博物馆新馆是怎样的体验?",
+          "url": "https://www.zhihu.com/question/29387162/answer/129043796558",
+          "author": "地球知识局",
+          "kind": "知乎延伸阅读",
+          "note": "社区讨论与个人经验，不代表馆方结论。",
+          "via": "zhihu-cli search zhihu"
+        }
+      ],
+      "imageKind": "AI illustration",
+      "referenceImage": null
+    }
+  ]
+}

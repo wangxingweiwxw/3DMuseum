@@ -1,0 +1,272 @@
+[
+  {
+    "file": "argentinosaurus.glb",
+    "bytes": 1673596,
+    "sha256": "cbac916915b1444c6a0faa35da85d735ff58c9f58dc5d21bd60bde39fa0fb592",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "chinese-water-deer.glb",
+    "bytes": 2401320,
+    "sha256": "d55806f188f9b5a16ea2a88381a960c18f9ceb1ed156ae6d12d57e4ecbe482a8",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "megatherium.glb",
+    "bytes": 2717936,
+    "sha256": "c9bddda0bd4a4d0a1c30776f744dd0dc2029aac94331a400e6313691426d085f",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "red-panda.glb",
+    "bytes": 1477248,
+    "sha256": "b4ccdffd0b73f114e74c07bebc008ede27ad42bd7d62b96380241179d899d3bd",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "saber-toothed-cat.glb",
+    "bytes": 2484444,
+    "sha256": "84a74600deb8a4dad5cad3659b887abd03e34df5c2fdab77e56f751c20db175d",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "siberian-tiger.glb",
+    "bytes": 2311028,
+    "sha256": "4dfcd6fb84a9368d5dee1c047f09c6eab86ecc3f1213427fd77c4e29d6eb6a94",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "smilodon-skull.glb",
+    "bytes": 1821736,
+    "sha256": "f23052045b325f3817f6c1512275a8d244f6cacaa6acb7fc40a929ea5a7594a8",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "trex-p1.glb",
+    "bytes": 1241776,
+    "sha256": "4bc1236cbc49f464eb588787567f56d89881356a753047bbb9b77e0a6199fcb5",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_draco_mesh_compression'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/bufferViews/0"
+      }
+    ]
+  },
+  {
+    "file": "trex-p2.glb",
+    "bytes": 1305216,
+    "sha256": "69d77d58217872dfac254fccd462754ef59a8cdc3b9b01d4be47e64505e34162",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_draco_mesh_compression'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/bufferViews/0"
+      }
+    ]
+  },
+  {
+    "file": "trex-p3.glb",
+    "bytes": 1334524,
+    "sha256": "7c4cfa762a84db539c2c0c4ee4c8cc309da1b5c715a2f0884af7a26d950215af",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_draco_mesh_compression'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/bufferViews/0"
+      }
+    ]
+  },
+  {
+    "file": "trex-p4.glb",
+    "bytes": 1303028,
+    "sha256": "c93d11dbeea5c6470875571aac1d32d946c485f6b94ecf3f2e83c99c4079f0bf",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_draco_mesh_compression'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/bufferViews/0"
+      }
+    ]
+  },
+  {
+    "file": "triceratops.glb",
+    "bytes": 3217148,
+    "sha256": "f19469a0a9ff03949aa7b3455d3e8d440194470e0d955ec0f811a2c0f92a79c8",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_draco_mesh_compression'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/bufferViews/0"
+      }
+    ]
+  },
+  {
+    "file": "tuojiangosaurus.glb",
+    "bytes": 2740368,
+    "sha256": "38600e14532363898b1fb96c0f0d4c36a3043c3e33a4ec0ace4a587710fb8c3a",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  },
+  {
+    "file": "woolly-rhinoceros.glb",
+    "bytes": 2897940,
+    "sha256": "a7a2dd366cbf32a95a53651316fd81b7cd7e4d14709c6c9e60c4d2a2afbf79ab",
+    "errors": 0,
+    "warnings": 1,
+    "messages": [
+      {
+        "code": "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE",
+        "message": "Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.",
+        "severity": 1,
+        "pointer": "/meshes/0/primitives/0/material"
+      }
+    ]
+  }
+]

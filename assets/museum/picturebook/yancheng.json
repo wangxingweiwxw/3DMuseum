@@ -1,0 +1,387 @@
+{
+  "id": "yancheng",
+  "name": "盐城市博物馆",
+  "rootId": "yancheng-book-01",
+  "pageCount": 11,
+  "exhibitCount": 8,
+  "eyebrow": "PICTUREBOOK / 盐与城的记忆",
+  "summary": "1 页概览 · 8 组展品 · 2 页探索专题",
+  "checkedAt": "2026-12-10",
+  "nodes": [
+    {
+      "id": "yancheng-book-01",
+      "parentId": null,
+      "title": "走进盐城：盐与城的记忆",
+      "image": "./assets/museum/picturebook/yancheng/01.webp",
+      "click": null,
+      "introduction": "盐城市博物馆以地方历史与城市发展为线索，带人认识盐城的过去。馆方“天下盐城”展览从早期文脉讲到近现代，把依海生活、海盐生产与人文变迁联系起来。本册选择活动提供的八组器物，从陶壶的刻纹、铜镜的镜背，走到煎盐的盘铁。画面中的组合是一条阅读路线；不同年代的器物，分别保存着这座城市的生活记忆。",
+      "question": "八组展品中，哪些主要帮助我们理解日常生活，哪件与制盐直接相关？",
+      "officialSources": [
+        {
+          "title": "盐城中国海盐博物馆（盐城市博物馆）：天下盐城展览简介",
+          "url": "https://www.chinahymuseum.com/",
+          "kind": "馆方资料"
+        },
+        {
+          "title": "盐阜大众报：馆方介绍盐城代表性文物",
+          "url": "https://paper.ycnews.cn/rb/pc/content/202203/22/content_5219.html",
+          "kind": "馆方采访报道"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [],
+      "referenceImage": null,
+      "referenceImages": []
+    },
+    {
+      "id": "yancheng-book-02",
+      "parentId": "yancheng-book-01",
+      "title": "新石器时代刻划纹小口陶壶：浅刻线里的风景",
+      "image": "./assets/museum/picturebook/yancheng/02.webp",
+      "click": null,
+      "introduction": "这件小口陶壶有宽阔的器腹，浅浅刻线分布在壶身。馆方采访报道将它与阜宁东园遗址联系起来，并介绍了把局部纹样理解为太阳与海水的解读。阅读时可以先沿着弧线、圆形和边框观察，再思考这种解释从何而来。刻划图案为认识先民的生活与观念提供线索；图案的形似与它的具体含义，需要分开讨论。",
+      "question": "先不看解释，你能在壶腹上找到哪些重复的线条？",
+      "officialSources": [
+        {
+          "title": "新华报业：探索盐城市博物馆的千年故事",
+          "url": "https://www.xhby.net/content/s66fbccd2e4b0458dc38cb7c1.html",
+          "kind": "馆方采访报道"
+        },
+        {
+          "title": "盐城市博物馆：盐韵雅居·博物共生",
+          "url": "https://tour.jschina.com.cn/lyjs/202508/t20250806_s68930ffde4b0310b14ad3d8a.shtml",
+          "kind": "馆方资料",
+          "note": "中国江苏网刊载，页面来源署名盐城市博物馆。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "新石器时代刻划纹小口陶壶"
+      ],
+      "referenceImage": "./assets/museum/yancheng-3-0.webp",
+      "referenceImages": [
+        {
+          "title": "新石器时代刻划纹小口陶壶 · 视角 1",
+          "url": "./assets/museum/yancheng-3-0.webp"
+        },
+        {
+          "title": "新石器时代刻划纹小口陶壶 · 视角 2",
+          "url": "./assets/museum/yancheng-3-1.webp"
+        },
+        {
+          "title": "新石器时代刻划纹小口陶壶 · 视角 3",
+          "url": "./assets/museum/yancheng-3-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-03",
+      "parentId": "yancheng-book-01",
+      "title": "商方格纹陶卣：陶土上的秩序",
+      "image": "./assets/museum/picturebook/yancheng/03.webp",
+      "click": null,
+      "introduction": "卣读作“有”，是古代器物的一种名称。故宫博物院的器类说明将卣介绍为商周时期的盛酒器。本页这件陶卣，最适合从颈部、鼓起的器腹和底部圈足开始观察，再寻找表面的方格纹。同一种器类可以用不同材料制作，认识它不能只靠轮廓。器类的一般用途也不等于已经检验过这件展品曾经盛放的具体内容。",
+      "question": "方格纹是平面的图案，还是表面有凹凸的纹理？对照照片寻找线索。",
+      "officialSources": [
+        {
+          "title": "故宫博物院：卣",
+          "url": "https://www.dpm.org.cn/lemmas/242203.html",
+          "kind": "补充器物知识",
+          "note": "介绍器类名称与一般用途，不等于盐城这件陶卣的残留物检测结论。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "商方格纹陶卣"
+      ],
+      "referenceImage": "./assets/museum/yancheng-1-0.webp",
+      "referenceImages": [
+        {
+          "title": "商方格纹陶卣 · 视角 1",
+          "url": "./assets/museum/yancheng-1-0.webp"
+        },
+        {
+          "title": "商方格纹陶卣 · 视角 2",
+          "url": "./assets/museum/yancheng-1-1.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-04",
+      "parentId": "yancheng-book-01",
+      "title": "汉星云纹铜镜：看清镜背的纹样",
+      "image": "./assets/museum/picturebook/yancheng/04.webp",
+      "click": null,
+      "introduction": "眼前密布纹样的一面是镜背。先找中央的镜钮，再向外寻找乳钉、曲线与边缘纹饰，便能看出装饰的层次。星云纹的名称容易让人想到天象，相关纹样也有不同的起源解释；不能把每个凸点都当作某颗真实星辰。盐城馆方署名文章将星云纹铜镜列入代表性文物IP。对照照片，可以练习区分表面锈色与原有纹饰。",
+      "question": "如果只看到这一面，怎样解释它与今天镜子外观的不同？",
+      "officialSources": [
+        {
+          "title": "盐城市博物馆：盐韵雅居·博物共生",
+          "url": "https://tour.jschina.com.cn/lyjs/202508/t20250806_s68930ffde4b0310b14ad3d8a.shtml",
+          "kind": "馆方资料",
+          "note": "中国江苏网刊载，页面来源署名盐城市博物馆。"
+        },
+        {
+          "title": "中国国家博物馆：星云连弧纹铜镜",
+          "url": "https://www.chnmuseum.cn/zp/zpml/csp/202203/t20220322_254452.shtml",
+          "kind": "同类器物比较",
+          "note": "用于理解纹饰，不把国博藏品的编号或出土信息用于盐城素材。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "汉星云纹铜镜"
+      ],
+      "referenceImage": "./assets/museum/yancheng-5-0.webp",
+      "referenceImages": [
+        {
+          "title": "汉星云纹铜镜 · 视角 1",
+          "url": "./assets/museum/yancheng-5-0.webp"
+        },
+        {
+          "title": "汉星云纹铜镜 · 视角 2",
+          "url": "./assets/museum/yancheng-5-1.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-05",
+      "parentId": "yancheng-book-01",
+      "title": "汉青铜博山炉：把山峦放进炉盖",
+      "image": "./assets/museum/picturebook/yancheng/05.webp",
+      "click": null,
+      "introduction": "博山炉是一类香炉，山形炉盖是它鲜明的特征。观察盐城素材，可以看到起伏的炉盖、孔洞、圆腹和承托底座。故宫同类器物资料说明，熏香的烟可从山峰之间的孔洞逸出，让山峦造型产生云雾环绕的效果。绘本将这层关系画成小幅用法示意；主体仍依据实物，不为它补上其他博山炉才有的人物、神兽或装饰。",
+      "question": "炉盖上的孔洞同时影响了哪两件事：外观，还是使用方式？",
+      "officialSources": [
+        {
+          "title": "故宫博物院：博山炉的山形炉盖与出烟孔",
+          "url": "https://intl.dpm.org.cn/BronzeBrassandCopper/58772.html",
+          "kind": "同类器物比较",
+          "note": "链接为故宫藏品，盐城素材的造型以本页实物照片为准。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "汉青铜博山炉"
+      ],
+      "referenceImage": "./assets/museum/yancheng-6-0.webp",
+      "referenceImages": [
+        {
+          "title": "汉青铜博山炉 · 视角 1",
+          "url": "./assets/museum/yancheng-6-0.webp"
+        },
+        {
+          "title": "汉青铜博山炉 · 视角 2",
+          "url": "./assets/museum/yancheng-6-1.webp"
+        },
+        {
+          "title": "汉青铜博山炉 · 视角 3",
+          "url": "./assets/museum/yancheng-6-2.webp"
+        },
+        {
+          "title": "汉青铜博山炉 · 视角 4",
+          "url": "./assets/museum/yancheng-6-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-06",
+      "parentId": "yancheng-book-01",
+      "title": "东晋青釉点褐彩鸡首壶：造型与釉彩的相遇",
+      "image": "./assets/museum/picturebook/yancheng/06.webp",
+      "click": null,
+      "introduction": "先找肩部的鸡首，再沿曲柄看到盘口，便能理解这件壶的命名。青釉之上点缀的褐彩，把造型与装饰联系在一起。温州博物馆的同类鸡首壶资料也介绍了盘口、曲柄、桥形耳和点彩，可作为跨馆比较的参考。不同藏品的细节各有差异，本页请以活动照片为观察对象，留意壶身比例和褐彩分布，而不是把两件器物视为同一件。",
+      "question": "鸡首、曲柄与桥形小耳分别在哪里？它们的形状有什么不同？",
+      "officialSources": [
+        {
+          "title": "温州博物馆：青釉点彩盘口鸡首壶",
+          "url": "https://wzmuseum.cn/Art/Art_28/Art_28_3272.aspx",
+          "kind": "同类器物比较",
+          "note": "比较鸡首、曲柄与褐彩；不套用该馆藏品的窑口、尺寸和纪年。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "东晋青釉点褐彩鸡首壶"
+      ],
+      "referenceImage": "./assets/museum/yancheng-0-0.webp",
+      "referenceImages": [
+        {
+          "title": "东晋青釉点褐彩鸡首壶 · 视角 1",
+          "url": "./assets/museum/yancheng-0-0.webp"
+        },
+        {
+          "title": "东晋青釉点褐彩鸡首壶 · 视角 2",
+          "url": "./assets/museum/yancheng-0-1.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-07",
+      "parentId": "yancheng-book-01",
+      "title": "隋青釉莲瓣纹八系罐：器肩上的小耳朵",
+      "image": "./assets/museum/picturebook/yancheng/07.webp",
+      "click": null,
+      "introduction": "八系罐的“系”是器肩上突起并形成孔隙的附属结构，莲瓣纹则构成器腹醒目的装饰。盐城馆方介绍把这件青釉罐列为代表性珍藏。阅读时可以沿肩部观察不同形状的系，再向下寻找莲瓣、圆点与釉色变化。一个角度不能看见整圈结构，所以本页提供多张素材对照。器物名称中的数字，是继续观察的提示：结合多个角度，才能核对完整的结构。",
+      "question": "换一个照片角度，能不能找到上一张被遮住的系？",
+      "officialSources": [
+        {
+          "title": "盐阜大众报：馆方介绍盐城代表性文物",
+          "url": "https://paper.ycnews.cn/rb/pc/content/202203/22/content_5219.html",
+          "kind": "馆方采访报道"
+        },
+        {
+          "title": "扬子晚报：盐博馆藏文物IP联名展",
+          "url": "https://www.yzwb.net/news/wl/202501/t20250127_188331.html",
+          "kind": "馆方活动报道"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "隋青釉莲瓣纹八系罐"
+      ],
+      "referenceImage": "./assets/museum/yancheng-7-0.webp",
+      "referenceImages": [
+        {
+          "title": "隋青釉莲瓣纹八系罐 · 视角 1",
+          "url": "./assets/museum/yancheng-7-0.webp"
+        },
+        {
+          "title": "隋青釉莲瓣纹八系罐 · 视角 2",
+          "url": "./assets/museum/yancheng-7-1.webp"
+        },
+        {
+          "title": "隋青釉莲瓣纹八系罐 · 视角 3",
+          "url": "./assets/museum/yancheng-7-2.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-08",
+      "parentId": "yancheng-book-01",
+      "title": "宋元切块盘铁：煎盐工具的线索",
+      "image": "./assets/museum/picturebook/yancheng/08.webp",
+      "click": null,
+      "introduction": "这块不起眼的铁器，把盐城的名字与生产生活连接起来。馆方采访资料介绍，市博物馆展出的切块盘铁与滨海县陈涛镇沉船发现有关，属于煎盐工具。先观察边缘、厚度和表面形态，再想象它怎样参与更大的器具组合。整块盘铁与切块盘铁需要区分，本册保留素材的切块外形，不把另一件圆形盘铁的重量、尺寸或产量写到它身上。",
+      "question": "为什么认识一件切块工具，还需要寻找其他块件与历史记录？",
+      "officialSources": [
+        {
+          "title": "盐阜大众报：馆方介绍盐城代表性文物",
+          "url": "https://paper.ycnews.cn/rb/pc/content/202203/22/content_5219.html",
+          "kind": "馆方采访报道"
+        },
+        {
+          "title": "盐城市文旅局：一圆一方，盐文化源远流长的“铁”证",
+          "url": "https://whgdj.yancheng.gov.cn/art/2024/4/1/art_2241_4171984.html",
+          "kind": "文旅部门资料",
+          "note": "用于理解盘铁与煎盐原理；文中整块盘铁的尺寸、重量不套用到本册切块素材。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "宋元切块盘铁"
+      ],
+      "referenceImage": "./assets/museum/yancheng-2-0.webp",
+      "referenceImages": [
+        {
+          "title": "宋元切块盘铁",
+          "url": "./assets/museum/yancheng-2-0.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-09",
+      "parentId": "yancheng-book-01",
+      "title": "明孔雀蓝釉蒜头瓶：一抹蓝与一段曲线",
+      "image": "./assets/museum/picturebook/yancheng/09.webp",
+      "click": null,
+      "introduction": "瓶口附近鼓起的部分像蒜头，这是器形名称的来源；沿着细长瓶颈向下，轮廓又逐渐展开为丰满的器腹。盐城馆方活动报道将明代孔雀蓝釉蒜头瓶列入馆藏文物IP。本页把视线放在口、颈、腹的连续变化和釉色上。照片中的颜色会受灯光影响，绘本则是艺术化表达；判断具体工艺与年代，需要器形、胎釉和档案等多种依据。",
+      "question": "遮住颜色，只看轮廓，你还能认出蒜头瓶吗？",
+      "officialSources": [
+        {
+          "title": "故宫博物院：蒜头瓶",
+          "url": "https://www.dpm.org.cn/lemmas/243641.html",
+          "kind": "补充器物知识"
+        },
+        {
+          "title": "扬子晚报：盐博馆藏文物IP联名展",
+          "url": "https://www.yzwb.net/news/wl/202501/t20250127_188331.html",
+          "kind": "馆方活动报道"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [
+        "明孔雀蓝釉蒜头瓶"
+      ],
+      "referenceImage": "./assets/museum/yancheng-4-0.webp",
+      "referenceImages": [
+        {
+          "title": "明孔雀蓝釉蒜头瓶 · 视角 1",
+          "url": "./assets/museum/yancheng-4-0.webp"
+        },
+        {
+          "title": "明孔雀蓝釉蒜头瓶 · 视角 2",
+          "url": "./assets/museum/yancheng-4-1.webp"
+        }
+      ]
+    },
+    {
+      "id": "yancheng-book-10",
+      "parentId": "yancheng-book-01",
+      "title": "从卤水到盐晶：读懂煎盐的基本原理",
+      "image": "./assets/museum/picturebook/yancheng/10.webp",
+      "click": null,
+      "introduction": "盐原本溶解在卤水中。加热使水分逐渐蒸发，溶液变浓，继续蒸发便可析出盐晶。盐城市文旅局刊载的馆方介绍，用盘铁架灶、加入卤水来解释古代煎盐。本页以三个步骤呈现基本原理，便于连接游戏中的制盐挑战。真实盐业生产还包含制卤、燃料组织和收储等环节，图中的通用器具是教学示意，不是某座古盐场的完整复原。",
+      "question": "加热时减少的主要是什么？盐是新产生的，还是原来就存在于卤水中？",
+      "officialSources": [
+        {
+          "title": "盐城市文旅局：一圆一方，盐文化源远流长的“铁”证",
+          "url": "https://whgdj.yancheng.gov.cn/art/2024/4/1/art_2241_4171984.html",
+          "kind": "文旅部门资料",
+          "note": "用于理解盘铁与煎盐原理；文中整块盘铁的尺寸、重量不套用到本册切块素材。"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [],
+      "referenceImage": null,
+      "referenceImages": []
+    },
+    {
+      "id": "yancheng-book-11",
+      "parentId": "yancheng-book-01",
+      "title": "把观察带回家：器形、纹饰与材料",
+      "image": "./assets/museum/picturebook/yancheng/11.webp",
+      "click": null,
+      "introduction": "选一件你记得最清楚的展品，先画轮廓，再记录一处纹饰或材料特征。把笔记分成“我看见”“我猜想”“我想问”，能帮助我们区分观察与解释。盐城馆方持续尝试让文物通过新的形式进入日常生活；这册绘本也希望成为继续探索的起点。翻回实物照片、比较不同角度，再打开来源资料，让一个细节带出新的问题。",
+      "question": "选一件展品，写下一个直接观察、一个猜测和一个需要查证的问题。",
+      "officialSources": [
+        {
+          "title": "盐城市博物馆：盐韵雅居·博物共生",
+          "url": "https://tour.jschina.com.cn/lyjs/202508/t20250806_s68930ffde4b0310b14ad3d8a.shtml",
+          "kind": "馆方资料",
+          "note": "中国江苏网刊载，页面来源署名盐城市博物馆。"
+        },
+        {
+          "title": "盐城市文旅局：探索文物活化利用",
+          "url": "https://whgdj.yancheng.gov.cn/art/2024/6/17/art_2241_4200983.html",
+          "kind": "文旅部门资料"
+        }
+      ],
+      "readings": [],
+      "imageKind": "AI illustration",
+      "exhibitNames": [],
+      "referenceImage": null,
+      "referenceImages": []
+    }
+  ]
+}
