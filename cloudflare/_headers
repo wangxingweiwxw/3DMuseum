@@ -10,3 +10,10 @@
   Cache-Control: no-cache
 /assets/vendor/three/examples/jsm/libs/draco/gltf/*.wasm
   Content-Type: application/wasm
+
+/assets/app/*
+  Cache-Control: public, max-age=31536000, immutable
+/assets/museum/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/assets/museum/*.json
+  Cache-Control: no-cache

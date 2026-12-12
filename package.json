@@ -15,6 +15,7 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
+    "esbuild": "0.28.2",
     "wrangler": "4.169.0"
   }
 }
